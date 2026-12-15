@@ -26,12 +26,15 @@ Usei o depurador para pausar a execução do app e analisar os valores das vari�
 A correção foi usada na função String.format("%02d/%02d/%04d", dia, mes + 1, ano) para padronizar melhor (dd/mm/aa). Após a correção, os dados passaram a ficar melhor na leitura e padrão
 
 COMO EXECUTAR:
-1. Instale o Android Studio.
-2. Clone o repositório do projeto.
-3. Abra a pasta do projeto no Android Studio.
-4. Aguarde a sincronização do Gradle.
-5. Execute o aplicativo em um emulador ou dispositivo Android compatível.
 OBS.: Eu tive que conectar ao cabo USB para conseguir executar, pois o meu notebook não suporta a execução pelo emulador.
+1. Ao entrar no app, há duas opções: Agendar consulta e ver consultas. Se for sua primeira vez usando, o histórico aparecerá vazio. Então intuitivamente, escolha Agendar consulta.
+2. Preencha os dados do seu paciente e o procedimento que ele irá realizar. Não há necessidade de colocar o 55, apenas o DDD
+3. Escolha o status do seu paciente, opção que também está disponível para edição posterior.
+4. Ao finalizar, clique em Salvar consulta.
+5. Com sua consulta salva, agora é possível ver o histórico de consultas que já estavam salvas.
+6. Se quiser editar, apenas clique sobre o quadrante da consulta desejada e poderá mudar qualquer informação (clicando em Salvar alterações no final) ou apagando aquela consulta.
+7. Para voltar para outras telas, use o voltar do seu próprio celular ou emulador.
+
 
 CAPTURAS DE TELA:
 ### Tela inicial
