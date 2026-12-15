@@ -1,24 +1,24 @@
 Trabalho final de Programação de Aplicativos - Gerenciamento de Consultas Odontológicas.
 
-Aluna: Paula Beatriz
-Turma: G101662
-Tema: Gerenciamento de consultas odontológicas.
+- Aluna: Paula Beatriz
+- Turma: G101662
+-Tema: Gerenciamento de consultas odontológicas.
 
 REQUISITOS:
-RF01: O aplicativo deve permitir cadastrar consultas odontológicas.
-RF02: O aplicativo deve listar as consultas cadastradas.
-RF03: O aplicativo deve permitir buscar uma consulta pelo seu identificador.
-RF04: O aplicativo deve permitir editar os dados de uma consulta.
-RF05: O aplicativo deve permitir excluir consultas mediante autorização.
-RF06: O aplicativo deve permitir atualizar o status de uma consulta.
+- RF01: O aplicativo deve permitir cadastrar consultas odontológicas.
+- cRF02: O aplicativo deve listar as consultas cadastradas.
+- RF03: O aplicativo deve permitir buscar uma consulta pelo seu identificador.
+- RF04: O aplicativo deve permitir editar os dados de uma consulta.
+- RF05: O aplicativo deve permitir excluir consultas mediante autorização.
+- RF06: O aplicativo deve permitir atualizar o status de uma consulta.
 
 MATRIZ DE RASTREABILIDADE:
-RF01 - CadastroActivity, ConsultaDAO - Teste funcional de cadastro;
-RF02 - ListarActivity, ConsultaAdapter - Teste funcional de listagem;
-RF03 - ConsultaDAO - Verificação de buscarPorId();
-RF04 - EditarActivity, ConsultaDAO - Teste funcional de edição;
-RF05 - EditarActivity, ConsultaDAO - Teste funcional de exclusão e confirmação;
-RF06 - EditarActivity, ConsultaValidator - Teste funcional de atualização de status.
+- RF01 - CadastroActivity, ConsultaDAO - Teste funcional de cadastro;
+- RF02 - ListarActivity, ConsultaAdapter - Teste funcional de listagem;
+- RF03 - ConsultaDAO - Verificação de buscarPorId();
+- RF04 - EditarActivity, ConsultaDAO - Teste funcional de edição;
+- RF05 - EditarActivity, ConsultaDAO - Teste funcional de exclusão e confirmação;
+- RF06 - EditarActivity, ConsultaValidator - Teste funcional de atualização de status.
 
 DEFEITO CORRIGIDO COM O DEPURADOR:
 Durante os testes do app, ocorreu um problema na execução dos dados da consulta, os números apareciam juntos (ex.: 17122026). O problema estava em CadastroActivity.java, na parte de dados.
