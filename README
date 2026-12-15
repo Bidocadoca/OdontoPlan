@@ -1,0 +1,32 @@
+ODONTOPLAN
+
+Aluna: Paula Beatriz
+Turma: G101662
+Tema: Gerenciamento de consultas odontológicas.
+
+REQUISITOS:
+RF01: O aplicativo deve permitir cadastrar consultas odontológicas.
+RF02: O aplicativo deve listar as consultas cadastradas.
+RF03: O aplicativo deve permitir buscar uma consulta pelo seu identificador.
+RF04: O aplicativo deve permitir editar os dados de uma consulta.
+RF05: O aplicativo deve permitir excluir consultas mediante confirmação.
+RF06: O aplicativo deve permitir atualizar o status de uma consulta.
+
+MATRIZ DE RASTREABILIDADE:
+RF01 - CadastroActivity, ConsultaDAO - Teste funcional de cadastro;
+RF02 - ListarActivity, ConsultaAdapter - Teste funcional de listagem;
+RF03 - ConsultaDAO - Verificação de buscarPorId();
+RF04 - EditarActivity, ConsultaDAO - Teste funcional de edição;
+RF05 - EditarActivity, ConsultaDAO - Teste funcional de exclusão e confirmação;
+RF06 - EditarActivity, ConsultaValidator - Teste funcional de atualização de status.
+
+COMO EXECUTAR:
+1. Instale o Android Studio.
+2. Clone o repositório do projeto.
+3. Abra a pasta do projeto no Android Studio.
+4. Aguarde a sincronização do Gradle.
+5. Execute o aplicativo em um emulador ou dispositivo Android compatível.
+OBS.: Eu tive que conectar ao cabo USB pra conseguir executar, porque o meu notebook não suporta a execução pelo emulador.
+Repositório: https://github.com/Bidocadoca/OdontoPlan
+
+Histórico
